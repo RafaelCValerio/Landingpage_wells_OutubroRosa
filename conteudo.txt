@@ -1,0 +1,474 @@
+/*Header*/
+
+Pesquisar
+
+PRODUTOS            
+OPORTUNIDADES            
+MARCAS            
+BEM-ESTAR MULHER            
+ÓTICA
+
+Falar sobre cancro fica bem
+
+O bem-estar quem é diagnosticado com cancro começa com o conhecimento. 
+Está na hora de ouvir, de o estudar e de aprender a cuida-lo. 
+
+
+Cancro da mama
+Autoexame
+Rastreio
+Marcação
+
+O Cancro da Mama
+
+O cancro da mama é um relevante problema de saúde pública. Segundo os dados estatísticos mais recentes (Globocan, 2024), o cancro da mama é o mais frequente (prevalente) em Portugal e em todo mundo.
+
+Em 2022, no nosso país, estima-se que cerca de 9.000 mulheres tenham sido diagnosticadas com cancro da mama e mais de 2.000 tenham morrido com esta doença. Apesar de ser o tipo de cancro mais incidente na mulher (com maior número de casos), cerca de 1 em cada 100 cancros da mama desenvolvem-se no homem.
+
+
+
+Autoexame da Mama
+
+Use suavemente
+as pontas dos dedos
+
+Verifique se existem 
+nódulos
+
+Examine a faixa
+vertical
+
+Examine no
+sentido horário
+
+
+
+Rastreio do Cancro da Mama
+
+O Rastreio de Cancro da Mama é uma atividade de medicina preventiva, de base comunitária através do qual se pretende o diagnóstico precoce, descobrindo tumores muito pequenos, muitas vezes não palpáveis e só vistos em mamografia ou ecografia ou em fase evolutiva não invasiva permitindo, assim, tratamentos menos mutilantes (cirurgia conservadora) e menos traumatizantes e uma sobrevida livre de doença e global mais longa.
+
+O Programa de Rastreio de Cancro da Mama (desenvolvido em estreita colaboração com os Cuidados de Saúde Primários) cobre atualmente, as regiões Centro e Norte e Sul do País.
+Utiliza sobretudo Unidades Móveis que se deslocam de 2 em 2 anos a cada concelho e Unidades Fixas.
+
+São enviadas cartas-convites às mulheres em idade rastreável (45-74 anos) inscritas nos Centros de Saúde, para realizar uma mamografia (exame gratuito).
+
+
+
+Rastreio
+
+Estás com duvidas?
+Marca um rastreio
+
+Nome
+Idade
+nº CC
+localidade
+email/ numero de telefone
+Enviar
+
+
+
+Recomendado para ti
+
+
+René Furterer
+Solaire Sun Ritual Protective Oil KPF50+
+Protetor SunRitual para Cabelo
+100 ml
+€9,73
+Adicionar
+
+Vitacê
+Vitacê com Zinco e Equinácea
+30 comprimidos
+€14,88
+Adicionar
+
+Wells
+Dispensador de Medicamentos Vertical
+Caixa Semanal para Comprimidos
+1 un
+€5,89
+Adicionar
+
+Resourse
+Resource Espessante Clear
+250 gr
+€19,59
+Adicionar
+
+Ivy Bears
+Women’s hair B12
+Gomas Reforço Cabelo e Unhas Mulher
+60 gomas
+€16,91
+Adicionar
+
+
+
+Subscreva a 
+Newsletter
+
+Digite o seu e-mail
+
+Subscrever
+
+
+
+
+/*FOOTER*/
+
+
+SOBRE NÓS
+A weells
+Seguros e Acordos
+As nossas Lojas
+Responsabilidade Social
+Trabalhe conosco
+Os nossos serviços
+Folhetos
+
+
+APOIO AO CLIENTE
+Contactos
+FAQ’s: Perguntas Frequentes
+Phishing: Sabe o que é os Cuidados a Ter
+Métodos de Pagamento
+Entregas
+Politicas de Devolução
+Politica de cookies
+
+
+A MINHA CONTA
+Conta
+Encoomendas
+Cartão Continente
+
+
+Politica de Privacidade
+Politica de Serviços
+Mapa de Site
+Livro de Reclamações
+
+
+
+cores:
+
+
+rosa:  rgba(233, 75, 138,100); 
+rosa claro: rgba(236, 102, 162,100);
+rosa escuro: rgba(138, 42, 70,100);
+cinzento: rgba(132, 132, 132,100);
+preto  
+branco
+
+ rgba(221, 221, 221, 100)
+
+ .top-site {
+
+    
+        padding: 10px 15px;
+    }
+
+    .wells {
+        height: 25px;
+    }
+
+    .laco img {
+        height: 20px;
+    }
+
+    .menu a img {
+        height: 16px;
+        width: 16px;
+        margin-left: 8px;
+    }
+
+    /* Separadores */
+    .separadores {
+        padding: 10px 0;
+    }
+
+    .separadores a {
+        margin: 5px 8px;
+        font-size: 10px;
+    }
+
+    /* Fica Bem */
+    .fica-bem {
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    .fica-bem h2 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+
+    .fica-bem p {
+        font-size: 14px;
+    }
+
+    /* Navegação */
+    #nav {
+        margin: 40px 0;
+    }
+
+    #nav a {
+        margin: 10px 15px;
+        font-size: 12px;
+    }
+
+    #nav a::before {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* Cancro */
+    .Cancro {
+        margin: 60px auto;
+        padding: 0 20px;
+    }
+
+    .Cancro h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .Cancro p {
+        font-size: 13px;
+        line-height: 1.6;
+        margin-bottom: 12px;
+    }
+
+
+    /* Autoexame */
+    .Autoexame h2 {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .desenhos {
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 15px;
+    }
+
+    .desenhos article {
+        margin: 10px 0;
+        max-width: 180px;
+        width: 100%;
+    }
+
+    .desenhos article img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .desenhos article p {
+        font-size: 12px;
+    }
+
+    /* Rastreio */
+    .Rastreio {
+        margin: 60px auto;
+        padding: 0 20px;
+    }
+
+    .Rastreio h2 {
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    .Rastreio p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* Marcação */
+    .Marcacao {
+        padding: 30px 15px;
+    }
+
+    .conteudo {
+        padding: 25px 15px;
+    }
+
+    .pergunta {
+        margin-bottom: 25px;
+    }
+
+    .pergunta h2 {
+        font-size: 20px;
+    }
+
+    .pergunta p {
+        font-size: 14px;
+    }
+
+    .input-element {
+        padding: 10px 15px;
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .btn {
+        padding: 10px 25px;
+        font-size: 13px;
+    }
+
+    /* Produtos */
+    .produtos {
+        margin: 40px auto;
+        padding: 0 15px;
+    }
+
+    .produtos article {
+        max-width: 100%;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .produtos img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .produtos h3 {
+        font-size: 11px;
+    }
+
+    .produtos h4 {
+        font-size: 13px;
+        min-height: 35px;
+    }
+
+    .produtos p {
+        font-size: 11px;
+    }
+
+    .produtos h5 {
+        font-size: 11px;
+    }
+
+    .produtos h6 {
+        font-size: 16px;
+    }
+
+    .produtos a {
+        padding: 8px 25px;
+        font-size: 12px;
+    }
+
+    /* Newsletter */
+    .Newsletter {
+        padding: 30px 15px;
+    }
+
+    .subscrever h1 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .input-email {
+        max-width: 100%;
+        margin: 10px 0;
+        font-size: 13px;
+    }
+
+    .subscrever .btn {
+        margin: 10px 0;
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Links */
+    .links {
+        padding: 30px 15px;
+    }
+
+    .conjunto {
+        flex-direction: column;
+    }
+
+    .links article {
+        margin: 15px 0;
+        width: 100%;
+    }
+
+    .links article p {
+        font-size: 13px;
+        margin-bottom: 12px;
+    }
+
+    .links article a {
+        font-size: 12px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 20px 15px;
+        flex-direction: column;
+        font-size: 11px;
+    }
+
+    footer .direitos {
+        max-width: 100%;
+        margin-bottom: 15px;
+    }
+
+    footer a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+.flex-container{display:flex;}
+.space-between{justify-content: space-between;}
+*{box-sizing:border-box;}
+body, h1, h2, h3, h4, h5, h6, p, img, figure{margin: 0;}
+.container{width:100%; max-width:1200px;margin:0 auto;padding:0 2%;}
+a{text-decoration: none; color: inherit;}
+article img{width: 100%;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

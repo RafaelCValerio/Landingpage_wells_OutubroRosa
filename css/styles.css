@@ -1,0 +1,687 @@
+/*GERAL*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito Sans', sans-serif;
+}
+a {
+  text-decoration: none; color: inherit;
+}
+
+
+/*MENU*/
+
+.top-site{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 30px;
+  background-color:rgba(233, 75, 138, 100 ); 
+  align-items: center;
+  padding: 15px 40px;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.wells {
+    height: 30px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.laco img {
+    height: 25px;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.shearch-bar {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 30px;
+}
+
+.input-element{
+    width: 100%;
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+}
+
+.menu a img {
+    height: 20px;
+    width: 20px;
+    margin-left: 20px;
+}
+
+.mobile{
+    display: none;
+}
+
+/*Separadores*/
+
+.separadores {
+    display: flex;
+    justify-content: left;
+    margin-left: 30px;
+    padding: 15px 0;
+}
+
+.separadores a {
+    color: black;
+    font-size: 12px;
+    font-weight: medium;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.separadores a:hover {
+    color: rgba(236, 102, 162,100);
+}
+
+
+/*Hero*/
+
+.hero {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.hero figure {
+    width: 100%;
+}
+
+.hero img {
+    width: 100%;
+    display: block;
+}
+
+/*FICA-BEM*/
+
+.fica-bem {
+    text-align: center;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.fica-bem h2 {
+    color: rgba(138, 42, 70,100);
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.fica-bem p {
+    color: black;
+    font-size: 16px;
+    font-weight: medium;
+}
+
+
+/*NAVEGAR*/
+
+#nav{
+    display: flex;
+    justify-content: center;
+    margin: 80px 0;
+    flex-wrap: wrap;
+}
+#nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: rgba(138, 42, 70,100);
+    font-weight: 600;
+    font-size: 14px;
+    transition: transform 0.3s;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+#nav a::before {
+    content: '';
+    width: 80px;
+    height: 80px;
+    background-color:rgba(233, 75, 138,100);
+    border-radius: 50%;
+    margin-bottom: 10px;
+    display: block;
+}
+
+#nav a:hover {
+    transform: translateY(-5px);
+}
+
+/*CANCRO*/
+
+.Cancro {
+    display: flex;
+    max-width: 900px;
+    margin: 120px auto;
+    align-items: center;
+}
+
+.Cancro h2 {
+    color: rgba(138, 42, 70,100);
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.Cancro p {
+    color: black;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.texto{
+    max-width: 350px;
+}
+
+.Cancro img {
+    margin-left: 300px;
+    width: 100%;
+    max-width: 300px;
+}
+
+
+/*AUTOEXAME*/
+
+.Autoexame {
+    display: block;
+}
+
+.Autoexame h2 {
+    text-align: center;
+    color: rgba(138, 42, 70,100);
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+
+.desenhos {
+    background-color: rgba(233, 75, 138,100);
+    display: flex;
+    padding:60px 40px;
+    justify-content: center;
+
+}
+
+.desenhos article {
+    background-color: white;
+    border-radius: 15px;
+    max-width:200px;
+    padding: 30px 20px;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: center;
+}
+
+.desenhos article img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    justify-content: center;
+}
+
+.desenhos article p {
+    color: black;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/*RASTREIO*/
+
+.Rastreio {
+    display: block;
+    max-width: 900px;
+    margin: 120px auto;
+}
+
+.Rastreio h2 {
+    color: rgba(138, 42, 70,100);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.colunas{    
+    display: flex;
+
+}
+
+.Rastreio article{
+    max-width: 400px;
+}
+
+.coluna2{
+    margin-left: 100px;
+}
+
+
+.Rastreio p {
+    color:black;
+    font-size: 15px;
+    font-weight: medium;
+    margin-bottom: 15px;
+}
+
+
+/*MARCAÇÃO*/
+
+.Marcacao {
+    background-color:  rgba(233, 75, 138,100);
+    padding: 60px 40px;
+    display: block;
+    align-items: center;
+
+}
+
+.conteudo{
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    display:flex;
+    max-width: 1000px;
+    margin:auto;
+}
+
+.pergunta{
+
+    text-align: center;
+    margin-left: 100px;
+    margin-top: 90px;
+}
+
+.pergunta h2 {
+    color:rgba(138, 42, 70,100);
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: bold;
+
+}
+
+.pergunta p {
+    color: black;
+    font-size: 16px;
+    margin-bottom: 5px;
+font-size: medium;
+}
+
+.forms {
+    text-align: right;
+    background-color: white;
+    border-radius: 15px;
+    flex-direction: column;
+    margin-left: 200px;
+    max-width: 500px;
+}
+
+.input-element {
+    padding: 12px 20px;
+    border: 1px solid  rgba(221, 221, 221, 100);
+    border-radius: 25px;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+    margin-bottom: 15px;
+    transition: border-color 0.3s;
+}
+
+.input-element:focus {
+    border-color:  rgba(233, 75, 138,100);
+}
+
+
+.btn {
+    padding: 12px 30px;
+    background-color:rgba(138, 42, 70,100);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: rgba(233, 75, 138,100);
+}
+
+
+/*PRODUTOS*/
+
+.produtos {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 40px;
+}
+
+.produtos {
+    display: flex;
+}
+
+.produtos article {
+    border: 1px solid rgba(221, 221, 221, 100);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    max-width: 200px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.produtos img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.produtos h3 {
+    text-align: left;
+    color:rgba(132, 132, 132,100);
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.produtos h4 {
+    text-align: left;
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    min-height: 40px;
+}
+
+.produtos p {
+    text-align: left;
+    color: rgba(132, 132, 132,100);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.produtos h5 {
+    text-align: left;
+    color: rgba(132, 132, 132,100);
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.produtos h6 {
+    color: rgba(138, 42, 70,100);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 15px;
+
+}
+
+.produtos a {
+    padding: 10px 30px;
+    background-color: rgba(138, 42, 70,100);
+    color: white;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.produtos a:hover {
+    background-color: rgba(233, 75, 138,100);
+}
+
+
+/*NEWSLETTER*/
+
+.Newsletter {
+    background-color: rgba(245, 245, 245, 100);
+    padding: 60px 40px;
+    text-align: center;
+    display:flex;
+
+}
+.subscrever{
+    width: 100%;
+
+}
+.subscrever h1 {
+    color: rgba(138, 42, 70,100);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.input-email {
+    padding: 12px 20px;
+    border: 1px solid  rgba(221, 221, 221, 100);
+    border-radius: 25px;
+    font-size: 14px;
+    outline: none;
+    width: 100%;
+    max-width: 400px;
+    margin-left: 10px;
+    margin-right: 10px;
+    
+}
+
+.subscrever .btn{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/*LINKS*/
+
+.links {
+    background-color:rgba(245, 245, 245, 100) ;
+    display:flex;
+    padding: 60px 40px;
+    flex-wrap: wrap;
+}
+
+.conjunto{
+    width: 100%;
+    display: flex;
+    margin-left: 200px;
+}
+
+.links article p {
+    color:rgba(138, 42, 70,100);
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.links article {
+    display: flex;
+    flex-direction: column;
+    margin-left: 80px;
+    margin-right: 80px ;
+}
+
+.links article a {
+    color: rgba(138, 42, 70,100);
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 4px;
+    margin-top: 4px;
+    transition: color 0.3s;
+}
+
+.links article a:hover {
+    color: rgba(233, 75, 138,100) ;
+}
+
+
+/*FOTTER*/
+
+footer {
+    background-color: rgba(138, 42, 70,100);
+    color: white;
+    padding: 30px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+footer .copyright {
+    font-weight: bold;
+}
+
+footer .direitos{
+    max-width: 400px;
+    margin-right: 100px;
+}
+
+footer a {
+    text-decoration: underline;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+
+
+/*MOBILE*/
+
+
+@media all and (max-width:480px){
+
+
+.top-site {
+        padding: 10px 15px;
+    }
+
+.menu a {
+    display: none;
+}
+
+.mobile{
+    display: block;
+}
+
+.mobile img{
+width: 20px;
+height: 20px;
+}
+
+.separadores{
+    display: none;
+}
+
+#nav {
+    flex-flow: column;
+
+}
+
+.Cancro{
+    flex-flow: column;
+}
+
+.Cancro img {
+    margin-left: 20px;
+}
+
+.desenhos {
+    flex-flow: column;
+}
+
+
+.colunas{    
+    flex-flow: column;
+    max-width:350px;
+}
+
+.coluna2{
+    margin-left: 0px;
+}
+
+.desenhos article{
+    margin-left: 100px;
+    margin-bottom: 25px;
+    margin-top: 25px;
+}
+
+.Rastreio{
+    max-width:350px;
+    margin-left: 80px;
+}
+
+
+.conteudo{
+ flex-flow:column;
+}
+
+.pergunta{
+    margin-left: 0px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+}
+
+.forms{
+    margin-left: 0px;
+}
+
+
+.produtos{
+    flex-flow: column;
+}
+
+.produtos article {
+    flex-flow: column;
+    margin-bottom: 20px;
+    margin-left: 100px;
+}
+
+.Newsletter {
+    flex-flow: column;
+}
+
+.subscrever .btn{
+    margin-top: 20px;
+}
+
+.conjunto{
+    flex-flow: column;
+    margin-left: 60px;
+    
+}
+
+.links article{
+    margin-bottom: 20px;
+}
+
+footer {
+    text-align: center;
+}
+
+footer .direitos{
+    text-align: center;
+    margin-left: 100px;
+    margin-bottom: 20px;
+}
+
+}
